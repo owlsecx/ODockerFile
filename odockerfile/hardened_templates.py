@@ -24,7 +24,7 @@ def hardened_dockerfile(kind: str = "python", port: int = 8080) -> str:
             "FROM " + builder + " AS build\nWORKDIR /src\n" + steps + "\n"
             "FROM " + runtime + "\n"
             "LABEL org.opencontainers.image.source=\"https://example.com/repo\" \\\n"
-            "      org.opencontainers.image.licenses=\"MIT\"\n"
+            "      org.opencontainers.image.licenses=\"<your-license>\"\n"
             "ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 PIP_NO_CACHE_DIR=1\n"
             "RUN groupadd -r -g 10001 app && useradd -r -u 10001 -g app -d /app -s /usr/sbin/nologin app\n"
             "WORKDIR /app\n"

@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=ODockerFile
+GenericName=Dockerfile & Compose Security Linter
+Comment=Dockerfile & docker-compose security linter — FROM/USER/ADD/secrets/RUN/HEALTHCHECK, privileged, caps, host NS, mounts; CIS Docker Benchmark & SARIF
+Exec=x-terminal-emulator -e bash -c "ODockerFile; echo; read -n1 -r -p 'Press any key to close...'"
+Icon=/usr/share/icons/Owl.png
+Terminal=false
+Categories=OScan;
+Keywords=ODockerFile;owlsec;docker;dockerfile;compose;cis;container;lint;audit;
+StartupNotify=true

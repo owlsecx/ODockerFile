@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "odockerfile"
+version = "1.0"
+description = "Dockerfile & docker-compose security linter — a stdlib Dockerfile parser and a minimal YAML (compose subset) parser build a model, then rules check base-image/FROM pinning, USER/root, ADD vs COPY, ENV/ARG secrets, RUN hygiene, HEALTHCHECK and (compose) privileged, capabilities, host namespaces and mounts, mapped to the CIS Docker Benchmark v1.6 and CWE with an A–F grade and SARIF export"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "GPL-3.0" }
+authors = [{ name = "khaled.s.haddad" }]
+keywords = ["docker", "dockerfile", "compose", "cis", "container", "lint", "audit", "sarif", "owlsec"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+]
+
+[project.urls]
+Homepage = "https://owlsec.org"
+
+[project.scripts]
+ODockerFile = "odockerfile.entry_point:main"
+
+[tool.setuptools]
+packages = ["odockerfile"]

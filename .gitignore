@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# ODockerFile runtime config / output
+/ODockerFile/
+
+# compiled binary
+ODockerFile
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store

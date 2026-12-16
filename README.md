@@ -19,9 +19,7 @@ FROM · USER · ADD · ENV/ARG secrets · RUN · HEALTHCHECK · privileged · ca
 
 ---
 
-> ⚠️ **AUTHORISED USE ONLY.** Lint Dockerfiles and compose files only for
-> projects you own or are permitted to assess. ODockerFile is read-only and
-> never builds or runs any image.
+> ⚠️ **AUTHORISED USE ONLY** — Lint Dockerfiles and compose files only for projects you own or are permitted to assess. ODockerFile is read-only and never builds or runs any image. Unauthorised use is illegal.
 
 ## 📌 Overview
 
@@ -54,6 +52,12 @@ and emits SARIF for CI — without ever building or pulling an image.
 - **CIS Docker Benchmark v1.6 + CWE** mapping, score, A–F grade, hardened templates
 - Export: **TXT · Markdown · JSON · CSV · SARIF**
 - Interactive menu TUI and a full non-interactive CLI, `--demo` self-test
+
+## ⚙️ Requirements
+
+- **Linux**
+- Prebuilt binary: nothing else needed
+- From source: Python 3.8+, standard library only
 
 ## 📥 Install
 

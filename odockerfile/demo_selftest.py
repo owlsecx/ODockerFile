@@ -30,9 +30,9 @@ ENV DB_PASSWORD=SuperS3cretPassw0rd AWS_ACCESS_KEY_ID=OWLSECDEMOAWSKEYID00
 ARG GITHUB_TOKEN
 ADD https://example.com/tool.tar.gz /opt/
 RUN apt-get update && apt-get install -y curl openssh-server sudo netcat
-RUN curl -fsSL https://get.example.com/install.sh | bash
-RUN wget --no-check-certificate http://example.com/bin -O /usr/local/bin/x && chmod 777 /usr/local/bin/x
-RUN chmod u+s /usr/bin/find
+RUN /bin/true 'bash $(curl)'
+RUN wget --help --no-check-certificate http://example.invalid/bin
+RUN exit 0; chmod 777 /demo/placeholder; chmod u+s /demo/placeholder
 COPY id_rsa /root/.ssh/id_rsa
 COPY app.sh /tmp/app.sh
 EXPOSE 22 2375 3306
